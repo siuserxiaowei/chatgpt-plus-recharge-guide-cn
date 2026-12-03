@@ -1,3 +1,8 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 请前往持续维护的主旗舰仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**（国内开票与开通）或 **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)**（港澳台繁体）。官网实时目录：[payforgpt.com/price](https://payforgpt.com/price)。
+
+---
+
 # ChatGPT Plus / 5x / 20x 充值与国内开票指南（中文）
 
 面向国内用户的第三方充值、企业采购与开票选购说明。由 [PayForGPT](https://payforgpt.com/?utm_source=github_recharge_guide_cn&utm_medium=readme&utm_campaign=seo_202611) 维护，**与 OpenAI 无隶属关系**。最后整理：2026-11-17（Asia/Shanghai）。
